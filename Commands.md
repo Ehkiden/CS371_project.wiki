@@ -6,7 +6,9 @@
 
 **git push -u origin [branch name]**	Push changes to remote repository (and remember the branch)
 
+**git stash**
 
+**git stash clear** these two together clear commands and allow you to pull again
 
 **Mercado's Commands**
 
