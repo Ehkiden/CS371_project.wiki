@@ -5,3 +5,10 @@
 **git commit -m "[commit message]"**	Commit changes
 
 **git push -u origin [branch name]**	Push changes to remote repository (and remember the branch)
+
+
+
+**Mercado's Commands**
+ sudo python scapy-skeleton.py
+
+sudo python3 ML-skeleton.py
